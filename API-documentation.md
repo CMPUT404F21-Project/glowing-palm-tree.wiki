@@ -2,18 +2,18 @@
 
 Please browse through the GitHub Wiki pages for details of each endpoint
 
-    # GET: retrieve all profiles on the server paginated
+    # GET retrieve all profiles on the server paginated
     https://glowing-palm-tree1.herokuapp.com/service/authors/
 
-    # GET: retrieve their profile
-    # POST: update profile
+    # GET retrieve their profile
+    # POST update profile
     https://glowing-palm-tree1.herokuapp.com/service/author/<str:author_id>/
     
-    # GET: get a list of authors who are their followers
+    # GET get a list of authors who are their followers
     https://glowing-palm-tree1.herokuapp.com/service/author/<str:author_id>/followers
     
-    # DELETE: remove a follower
-    # PUT: Add a follower (must be authenticated)
+    # DELETE remove a follower
+    # PUT Add a follower (must be authenticated)
     # GET check if follower
     https://glowing-palm-tree1.herokuapp.com/service/author/<str:author_id>/followers/<str:foreign_author_id>
 
@@ -32,8 +32,8 @@ Please browse through the GitHub Wiki pages for details of each endpoint
     # POST if you post an object of “type”:”comment”, it will add your comment to the post
     https://glowing-palm-tree1.herokuapp.com/service/author/<str:author_id>/posts/<str:post_id>/commentsaccess
 
-    # GET: if authenticated get a list of posts sent to {AUTHOR_ID}
-    # POST: send a post to the author
+    # GET if authenticated get a list of posts sent to {AUTHOR_ID}
+    # POST send a post to the author
     # if the type is “post” then add that post to the author’s inbox
     # if the type is “follow” then add that follow to the author’s inbox to approve later
     # if the type is “like” then add that like to the author’s inbox
