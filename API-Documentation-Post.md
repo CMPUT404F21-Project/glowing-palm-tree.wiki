@@ -26,7 +26,8 @@ URL: `https://glowing-palm-tree1.herokuapp.com/service/author/<str:author_id>/po
 GET a list of likes from other authors on author_id’s post post_id comment comment_id\
 URL: `https://glowing-palm-tree1.herokuapp.com/service/author/<str:author_id>/posts/<str:post_id>/comments/<str:comment_id>/likes`\
 
-Example: 
+Example:
+
     {
         "type": "post",
         "data": [
