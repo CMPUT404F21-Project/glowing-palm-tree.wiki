@@ -8,18 +8,6 @@ GET get recent posts of author (paginated)\
 POST create a new post but generate a post_id\
 URL: `https://glowing-palm-tree1.herokuapp.com/service/author/<str:author_id>/posts/`
 
-GET get comments of the post\
-POST if you post an object of “type”:”comment”, it will add your comment to the post\
-URL: `https://glowing-palm-tree1.herokuapp.com/service/author/<str:author_id>/posts/<str:post_id>/commentsaccess`
-
-GET if authenticated get a list of posts sent to {AUTHOR_ID}\
-POST send a post to the author\
-if the type is “post” then add that post to the author’s inbox\
-if the type is “follow” then add that follow to the author’s inbox to approve later\
-if the type is “like” then add that like to the author’s inbox\
-DELETE clear the inbox\
-URL: `https://glowing-palm-tree1.herokuapp.com/service/author/<str:author_id>/inbox/`
-
 Example:
 
     {
