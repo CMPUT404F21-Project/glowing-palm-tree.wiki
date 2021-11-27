@@ -15,7 +15,7 @@ Example:
                 "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
             },
             {
-                "type":"author",
+                "type": "author",
                 "id": "https://glowing-palm-tree1.herokuapp.com/service/author/34aa4ca7-965a-4b1a-b84d-0d7e2341ff6b",
                 "url": "https://glowing-palm-tree1.herokuapp.com/service/author/34aa4ca7-965a-4b1a-b84d-0d7e2341ff6b",
                 "host": "http://127.0.0.1:5454/",
