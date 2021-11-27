@@ -27,7 +27,6 @@ Please browse through the GitHub Wiki pages for details of each endpoint
     # POST create a new post but generate a post_id
     https://glowing-palm-tree1.herokuapp.com/service/author/<str:author_id>/posts/
 
-
     # GET get comments of the post
     # POST if you post an object of “type”:”comment”, it will add your comment to the post
     https://glowing-palm-tree1.herokuapp.com/service/author/<str:author_id>/posts/<str:post_id>/commentsaccess
