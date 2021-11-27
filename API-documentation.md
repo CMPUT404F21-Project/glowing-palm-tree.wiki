@@ -36,7 +36,7 @@ Please browse through the GitHub Wiki pages for details of each endpoint
     # if the type is “post” then add that post to the author’s inbox
     # if the type is “follow” then add that follow to the author’s inbox to approve later
     # if the type is “like” then add that like to the author’s inbox
-    # DELETE: clear the inbox
+    # DELETE clear the inbox
     https://glowing-palm-tree1.herokuapp.com/service/author/<str:author_id>/inbox/
 
     # GET a list of likes from other authors on author_id’s post post_id
