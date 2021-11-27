@@ -1,3 +1,7 @@
+## List of API endpoints
+
+Please browse through the GitHub Wiki pages for details of each endpoint
+
     # GET: retrieve all profiles on the server paginated
     https://glowing-palm-tree1.herokuapp.com/service/authors/
 
