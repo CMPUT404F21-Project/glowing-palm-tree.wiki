@@ -14,7 +14,7 @@ L = Low, M = Medium, H = High
 | As an author, I can share other author’s public posts | H | C |
 | As an author, I can re-share other author’s friend posts to my friends | M | C |
 | As an author, posts I make can be in simple plain text | H | C |
-| As an author, posts I make can be in CommonMark | L | T |
+| As an author, posts I make can be in CommonMark | L | I |
 | As an author, I want a consistent identity per server | H | C |
 | As an author, I want to pull my GitHub activities to my “stream” | L | T |
 | As an author, I want to post posts to my “stream” | M | C |
@@ -22,7 +22,7 @@ L = Low, M = Medium, H = High
 | As an author, I want to befriend local authors | H | C |
 | As an author, I want to befriend remote authors | H | I |
 | As an author, I want to feel safe about sharing images and posts with my friends – images shared with friends should only be visible to friends and friends of them | M | I |
-| As an author, when someone sends me a friends-only post, I want to see the likes | L | T |
+| As an author, when someone sends me a friends-only post, I want to see the likes | L | I |
 | As an author, comments on friends-only posts are private only to me, the original author | L | C |
 | As an author, I want un-befriend local and remote authors | H | C |
 | As an author, I want to be able to use my web browser to manage my profile | H | C |
@@ -30,7 +30,7 @@ L = Low, M = Medium, H = High
 | As an author, other authors cannot modify my public post | H | C |
 | As an author, other authors cannot modify my shared-to-friends post | H | C |
 | As an author, I want to comment on posts that I can access | M | I |
-| As an author, I want to like posts that I can access | L | T |
+| As an author, I want to like posts that I can access | L | I |
 | As an author, my server will know about my friends | H | C |
 | As an author, when I befriend someone, I follow them; only when the other authors befriend me do I count as a real friend | H | C |
 | As an author, I want to know if someone newly follows me | M | C |
