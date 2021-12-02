@@ -14,9 +14,9 @@ L = Low, M = Medium, H = High
 | As an author, I can share other author’s public posts | H | C |
 | As an author, I can re-share other author’s friend posts to my friends | M | C |
 | As an author, posts I make can be in simple plain text | H | C |
-| As an author, posts I make can be in CommonMark | L | I |
+| As an author, posts I make can be in CommonMark | L | C |
 | As an author, I want a consistent identity per server | H | C |
-| As an author, I want to pull my GitHub activities to my “stream” | L | T |
+| As an author, I want to pull my GitHub activities to my “stream” | L | I |
 | As an author, I want to post posts to my “stream” | M | C |
 | As an author, I want to delete my public posts | H | C |
 | As an author, I want to befriend local authors | H | C |
@@ -42,9 +42,9 @@ L = Low, M = Medium, H = High
 | As a server admin, I want to be able to add, modify and remove authors | H | C |
 | As a server admin, I want to, OPTIONALLY, be able to allow users to sign-up but require my OK to finally be on my server | L | T |
 | As a server admin, I do not want to do any heavy setup to get the posts from my authors’ friends | M | C |
-| As a server admin, I want a restful interface for most operations | H | I |
-| As a server admin, I want to be able to add nodes to share with | M | I |
-| As a server admin, I want to be able to remove nodes and stop sharing with them | M | I |
-| As a server admin, I can limit nodes connecting to me via authentication | M | I |
-| As a server admin, node-to-node connections can be authenticated with HTTP Basic Auth | M | I |
+| As a server admin, I want a restful interface for most operations | H | C |
+| As a server admin, I want to be able to add nodes to share with | M | C |
+| As a server admin, I want to be able to remove nodes and stop sharing with them | M | C |
+| As a server admin, I can limit nodes connecting to me via authentication | M | C |
+| As a server admin, node-to-node connections can be authenticated with HTTP Basic Auth | M | C |
 | As a server admin, I can disable the node-to-node interfaces for connections that are not authenticated | H | C |
