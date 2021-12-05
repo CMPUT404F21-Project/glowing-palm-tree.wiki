@@ -34,17 +34,12 @@ Example:
 
     {
         "type": "author",
-        "data": [
-            {
-                "type": "author",
-                "id": "https://glowing-palm-tree1.herokuapp.com/service/author/34aa4ca7-965a-4b1a-b84d-0d7e2341ff6b",
-                "url": "https://glowing-palm-tree1.herokuapp.com/service/author/34aa4ca7-965a-4b1a-b84d-0d7e2341ff6b",
-                "host": "https://glowing-palm-tree1.herokuapp.com/",
-                "displayName": "Jingling",
-                "github": null,
-                "profileImage": null
-            }
-        ]
+        "id": "https://glowing-palm-tree1.herokuapp.com/service/author/34aa4ca7-965a-4b1a-b84d-0d7e2341ff6b",
+        "url": "https://glowing-palm-tree1.herokuapp.com/service/author/34aa4ca7-965a-4b1a-b84d-0d7e2341ff6b",
+        "host": "https://glowing-palm-tree1.herokuapp.com/",
+        "displayName": "Jingling",
+        "github": null,
+        "profileImage": null
     }
 
 
@@ -84,16 +79,11 @@ URL: `https://glowing-palm-tree1.herokuapp.com/service/author/<str:author_id>/fo
 Example:
 
     {
-        "type": "follower",
-        "data": [
-            {
-                "type": "author",
-                "id": "https://glowing-palm-tree1.herokuapp.com/service/author/34aa4ca7-965a-4b1a-b84d-0d7e2341ff6b",
-                "url": "https://glowing-palm-tree1.herokuapp.com/service/author/34aa4ca7-965a-4b1a-b84d-0d7e2341ff6b",
-                "host": "https://glowing-palm-tree1.herokuapp.com/",
-                "displayName": "Jingling",
-                "github": null,
-                "profileImage": null
-            }
-        ]
+        "type": "author",
+        "id": "https://glowing-palm-tree1.herokuapp.com/service/author/34aa4ca7-965a-4b1a-b84d-0d7e2341ff6b",
+        "url": "https://glowing-palm-tree1.herokuapp.com/service/author/34aa4ca7-965a-4b1a-b84d-0d7e2341ff6b",
+        "host": "https://glowing-palm-tree1.herokuapp.com/",
+        "displayName": "Jingling",
+        "github": null,
+        "profileImage": null
     }
