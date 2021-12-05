@@ -29,7 +29,7 @@ Please browse through the GitHub Wiki pages for details of each endpoint
 
     # GET get comments of the post
     # POST if you post an object of “type”:”comment”, it will add your comment to the post
-    https://glowing-palm-tree1.herokuapp.com/service/author/<str:author_id>/posts/<str:post_id>/commentsaccess
+    https://glowing-palm-tree1.herokuapp.com/service/author/<str:author_id>/posts/<str:post_id>/comments
 
     # GET if authenticated get a list of posts sent to {AUTHOR_ID}
     # POST send a post to the author
